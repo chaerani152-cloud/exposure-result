@@ -20,11 +20,13 @@
 - playwright hilang; diinstal beserta Chromium Headless Shell.
 - Kunci Gemini 1, 2, 3, 5, 6, 7, 8, 10 habis (429, 20/20). Kunci 9 kena 503 overload, bukan 429.
 - Pembuatan kunci baru diblokir batas project AI Studio. Hapus project key8 (23:04 WIB) tidak membebaskan kuota (pending 30 hari).
-- Push GitHub 403: token Codespace repo-scoped, hanya untuk repo starfield-buildathon-2026.
+- Push GitHub: 403 teratasi 22 Des 16:46 WIB dengan PAT classic scope repo (sudo mode); stage-2 004d61c dan stage-3 a82cf80 ter-push ke origin/main.
 
 ## Waktu dan biaya terukur
 
 - Toy stage 4: LOLOS 19:52:05 WIB 21 Des 2026.
 - Exposure stage 1: lolos host 20:27:20 WIB, isolated 20:31:46 WIB 21 Des 2026.
-- Exposure stage 2: 2 lolos, 10 gagal (run 22:28 WIB).
+- Exposure stage 2: LOLOS 12/12 (host eb3f19ba + isolated 539fcccf, 22 Des 2026).
+- Exposure stage 3: LOLOS 6/6 (host eb3f19ba + isolated 539fcccf, tanpa regresi, 22 Des 2026).
+- Exposure stage 4: BELUM diimplementasikan (0/6 pada run isolated 539fcccf, 22 Des 2026; spek dibaca, implementasi tertunda karena agen Copilot diblokir kebijakan).
 - Kunci 11 aktif sejak 22:36 WIB; kunci 9 cadangan.
