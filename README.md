@@ -2,7 +2,7 @@
 
 Backend HTTP service yang melacak perangkat lunak yang dijalankan
 
- sebuah armada, advisory yang mengeksposnya, dan rencana perbaikan.
+sebuah armada, advisory yang mengeksposnya, dan rencana perbaikan.
 
 ## Struktur repo
 
@@ -11,7 +11,6 @@ Backend HTTP service yang melacak perangkat lunak yang dijalankan
 - stage-3/ - (lolos 6/6)
 - stage-4/ - (sedang dikerjakan Builder; baseline 0/6)
 - mandates/ - Mandat tiga seat
-- room.json - Unduhan utuh sesi room Band.
 - usage.json - Pemakaian kunci/model.
 
 ## Menjalankan
@@ -23,7 +22,7 @@ Lihat stage-N/RUN.md untuk perintah build dan run
 - Stage 1: lolos harness (host 20:27 WIB, isolated 20:31 WIB, 21 Des 2026).
 - Stage 2: LOLOS 12/12 (host eb3f19ba + isolated 539fcccf, 22 Des 2026).
 - Stage 3: LOLOS 6/6 (host eb3f19ba + isolated 539fcccf, tanpa regresi, 22 Des 2026).
-- Stage 4: sedang dikerjakan Builder (ditugaskan 22 Des 17:01 WIB; baseline 0/6 pada run isolated 539fcccf).
+- Stage 4: 5/6 harness host (run 5ae68f2f, 22:40 WIB 22 Des 2026), isolated belum jalan
 
 ## Room dan repo
 
