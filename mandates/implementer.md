@@ -1,7 +1,7 @@
 # implementer
 
-Harness:
-Model:
+Harness: Band Desktop
+Model: Gemini (Google AI Studio API)
 Effort:
 
 Build the task assigned by @coordinator in the specified result repository.

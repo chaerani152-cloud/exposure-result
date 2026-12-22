@@ -1,7 +1,7 @@
 # coordinator
 
-Harness:
-Model:
+Harness: Band Desktop
+Model: Gemini (Google AI Studio API)
 Effort:
 
 You coordinate the work. Give @implementer the task and tell @reviewer what to check.

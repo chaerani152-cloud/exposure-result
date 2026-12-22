@@ -1,7 +1,7 @@
 # reviewer
 
-Harness:
-Model:
+Harness: Band Desktop
+Model: Gemini (Google AI Studio API)
 Effort:
 
 When @implementer hands over the work, compare it with the requirements from
