@@ -2,7 +2,7 @@
 
 Backend HTTP service yang melacak perangkat lunak yang dijalankan
 
-sebuah armada, advisory yang mengeksposnya, dan rencana perbaikan.
+ sebuah armada, advisory yang mengeksposnya, dan rencana perbaikan.
 
 ## Struktur repo
 
