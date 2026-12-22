@@ -18,7 +18,7 @@
 - compareVersion tidak terdefinisi; diganti cmpVersionEco di containsEco.
 - pytest hilang dari Python harness; diinstal pytest 9.2.0.
 - playwright hilang; diinstal beserta Chromium Headless Shell.
-- Kunci Gemini 1, 2, 3, 5, 6, 7, 8 habis (429, 20/20). Kunci 9 kena 503 overload, bukan 429.
+- Kunci Gemini 1, 2, 3, 5, 6, 7, 8, 10 habis (429, 20/20). Kunci 9 kena 503 overload, bukan 429.
 - Pembuatan kunci baru diblokir batas project AI Studio. Hapus project key8 (23:04 WIB) tidak membebaskan kuota (pending 30 hari).
 - Push GitHub: 403 teratasi 22 Des 16:46 WIB dengan PAT classic scope repo (sudo mode); stage-2 004d61c dan stage-3 a82cf80 ter-push ke origin/main.
 
